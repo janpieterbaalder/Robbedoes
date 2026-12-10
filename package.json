@@ -12,7 +12,7 @@
     "build:venues": "node --import tsx scripts/build-venues.ts"
   },
   "dependencies": {
-    "next": "16.3.6",
+    "next": "16.5.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "lucide-react": "1.48.0",
